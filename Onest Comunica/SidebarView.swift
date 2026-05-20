@@ -10,7 +10,7 @@ import Foundation
 
 import UIKit
 
-protocol SidebarViewDelegate: class {
+protocol SidebarViewDelegate: AnyObject {
     func sidebarDidSelectRow(row: Row)
 }
 
