@@ -1,0 +1,480 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A915C4F29899EA800B74076 /* timeout.html in Resources */ = {isa = PBXBuildFile; fileRef = 1A915C4E29899EA800B74076 /* timeout.html */; };
+		1A915C512989A02200B74076 /* html in Resources */ = {isa = PBXBuildFile; fileRef = 1A915C502989A02200B74076 /* html */; };
+		45E9E09D320694CD83C3A4D0 /* Pods_Onest_Comunica.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2E81411358D89D1B710A0A3A /* Pods_Onest_Comunica.framework */; };
+		AD1BDA702972A31E00787914 /* Logo blanco.png in Resources */ = {isa = PBXBuildFile; fileRef = AD1BDA6F2972A31700787914 /* Logo blanco.png */; };
+		AD3C2E70295EADD100F56CFF /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AD6C44A124C12ADD00371D48 /* Preview Assets.xcassets */; };
+		AD3C2E82295EAE7300F56CFF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AD6C449E24C12ADD00371D48 /* Assets.xcassets */; };
+		AD3C2EA3295EAEB600F56CFF /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = AD820B5124CCA1A8002E6A97 /* GoogleService-Info.plist */; };
+		AD6C449624C12ABC00371D48 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD6C449524C12ABC00371D48 /* AppDelegate.swift */; };
+		AD6C449824C12ABC00371D48 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD6C449724C12ABC00371D48 /* SceneDelegate.swift */; };
+		AD6C449B24C12ABC00371D48 /* Onest_Comunica.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = AD6C449924C12ABC00371D48 /* Onest_Comunica.xcdatamodeld */; };
+		AD6C449D24C12ABC00371D48 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD6C449C24C12ABC00371D48 /* ContentView.swift */; };
+		AD6C44A524C12ADD00371D48 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AD6C44A324C12ADD00371D48 /* LaunchScreen.storyboard */; };
+		AD6C44AD24C15C7F00371D48 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD6C44AC24C15C7F00371D48 /* ViewController.swift */; };
+		ADFBA2B224C20AB6002C8BC5 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADFBA2B124C20AB6002C8BC5 /* SidebarView.swift */; };
+		ADFBA2B424C21A5C002C8BC5 /* EditProfileVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADFBA2B324C21A5C002C8BC5 /* EditProfileVC.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1A915C4E29899EA800B74076 /* timeout.html */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.html; name = timeout.html; path = html/timeout.html; sourceTree = "<group>"; };
+		1A915C502989A02200B74076 /* html */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = html; sourceTree = SOURCE_ROOT; };
+		2E81411358D89D1B710A0A3A /* Pods_Onest_Comunica.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Onest_Comunica.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD1BDA6F2972A31700787914 /* Logo blanco.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Logo blanco.png"; sourceTree = "<group>"; };
+		AD6C449224C12ABC00371D48 /* Onest Comunica.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Onest Comunica.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD6C449524C12ABC00371D48 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AD6C449724C12ABC00371D48 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		AD6C449A24C12ABC00371D48 /* Onest_Comunica.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Onest_Comunica.xcdatamodel; sourceTree = "<group>"; };
+		AD6C449C24C12ABC00371D48 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AD6C449E24C12ADD00371D48 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AD6C44A124C12ADD00371D48 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		AD6C44A424C12ADD00371D48 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		AD6C44A624C12ADD00371D48 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AD6C44AC24C15C7F00371D48 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		AD820B5024CBE0CA002E6A97 /* Onest Comunica.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Onest Comunica.entitlements"; sourceTree = "<group>"; };
+		AD820B5124CCA1A8002E6A97 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		ADFBA2B124C20AB6002C8BC5 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		ADFBA2B324C21A5C002C8BC5 /* EditProfileVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileVC.swift; sourceTree = "<group>"; };
+		EC587686C8176CCAEA77F136 /* Pods-Onest Comunica.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Onest Comunica.release.xcconfig"; path = "Target Support Files/Pods-Onest Comunica/Pods-Onest Comunica.release.xcconfig"; sourceTree = "<group>"; };
+		EF737532B76ADAF50AEB5539 /* Pods-Onest Comunica.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Onest Comunica.debug.xcconfig"; path = "Target Support Files/Pods-Onest Comunica/Pods-Onest Comunica.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AD6C448F24C12ABC00371D48 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				45E9E09D320694CD83C3A4D0 /* Pods_Onest_Comunica.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4C2062A11073932E1268AB84 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				EF737532B76ADAF50AEB5539 /* Pods-Onest Comunica.debug.xcconfig */,
+				EC587686C8176CCAEA77F136 /* Pods-Onest Comunica.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		AD6C448924C12ABC00371D48 = {
+			isa = PBXGroup;
+			children = (
+				1A915C4E29899EA800B74076 /* timeout.html */,
+				AD1BDA6F2972A31700787914 /* Logo blanco.png */,
+				AD6C449424C12ABC00371D48 /* Onest Comunica */,
+				AD6C449324C12ABC00371D48 /* Products */,
+				4C2062A11073932E1268AB84 /* Pods */,
+				FF2134998CF0F5A8300A5A24 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		AD6C449324C12ABC00371D48 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AD6C449224C12ABC00371D48 /* Onest Comunica.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AD6C449424C12ABC00371D48 /* Onest Comunica */ = {
+			isa = PBXGroup;
+			children = (
+				1A915C502989A02200B74076 /* html */,
+				AD820B5124CCA1A8002E6A97 /* GoogleService-Info.plist */,
+				AD820B5024CBE0CA002E6A97 /* Onest Comunica.entitlements */,
+				AD6C44AC24C15C7F00371D48 /* ViewController.swift */,
+				ADFBA2B124C20AB6002C8BC5 /* SidebarView.swift */,
+				AD6C449524C12ABC00371D48 /* AppDelegate.swift */,
+				AD6C449724C12ABC00371D48 /* SceneDelegate.swift */,
+				AD6C449C24C12ABC00371D48 /* ContentView.swift */,
+				AD6C449E24C12ADD00371D48 /* Assets.xcassets */,
+				AD6C44A324C12ADD00371D48 /* LaunchScreen.storyboard */,
+				AD6C44A624C12ADD00371D48 /* Info.plist */,
+				AD6C449924C12ABC00371D48 /* Onest_Comunica.xcdatamodeld */,
+				AD6C44A024C12ADD00371D48 /* Preview Content */,
+				ADFBA2B324C21A5C002C8BC5 /* EditProfileVC.swift */,
+			);
+			path = "Onest Comunica";
+			sourceTree = "<group>";
+		};
+		AD6C44A024C12ADD00371D48 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				AD6C44A124C12ADD00371D48 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		FF2134998CF0F5A8300A5A24 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2E81411358D89D1B710A0A3A /* Pods_Onest_Comunica.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AD6C449124C12ABC00371D48 /* Onest Comunica */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD6C44A924C12ADD00371D48 /* Build configuration list for PBXNativeTarget "Onest Comunica" */;
+			buildPhases = (
+				DDDEF8523CF86414C8239082 /* [CP] Check Pods Manifest.lock */,
+				AD6C448E24C12ABC00371D48 /* Sources */,
+				AD6C448F24C12ABC00371D48 /* Frameworks */,
+				AD6C449024C12ABC00371D48 /* Resources */,
+				DEEE0738C99EB6EA6A6800F5 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Onest Comunica";
+			productName = "Onest Comunica";
+			productReference = AD6C449224C12ABC00371D48 /* Onest Comunica.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AD6C448A24C12ABC00371D48 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1150;
+				LastUpgradeCheck = 1240;
+				ORGANIZATIONNAME = "Miguel Maldonado Clemente";
+				TargetAttributes = {
+					AD6C449124C12ABC00371D48 = {
+						CreatedOnToolsVersion = 11.5;
+					};
+				};
+			};
+			buildConfigurationList = AD6C448D24C12ABC00371D48 /* Build configuration list for PBXProject "Onest Comunica" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AD6C448924C12ABC00371D48;
+			productRefGroup = AD6C449324C12ABC00371D48 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AD6C449124C12ABC00371D48 /* Onest Comunica */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AD6C449024C12ABC00371D48 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A915C4F29899EA800B74076 /* timeout.html in Resources */,
+				AD1BDA702972A31E00787914 /* Logo blanco.png in Resources */,
+				AD3C2EA3295EAEB600F56CFF /* GoogleService-Info.plist in Resources */,
+				AD3C2E82295EAE7300F56CFF /* Assets.xcassets in Resources */,
+				AD3C2E70295EADD100F56CFF /* Preview Assets.xcassets in Resources */,
+				1A915C512989A02200B74076 /* html in Resources */,
+				AD6C44A524C12ADD00371D48 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		DDDEF8523CF86414C8239082 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Onest Comunica-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DEEE0738C99EB6EA6A6800F5 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Onest Comunica/Pods-Onest Comunica-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Onest Comunica/Pods-Onest Comunica-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Onest Comunica/Pods-Onest Comunica-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AD6C448E24C12ABC00371D48 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD6C44AD24C15C7F00371D48 /* ViewController.swift in Sources */,
+				AD6C449624C12ABC00371D48 /* AppDelegate.swift in Sources */,
+				AD6C449B24C12ABC00371D48 /* Onest_Comunica.xcdatamodeld in Sources */,
+				AD6C449D24C12ABC00371D48 /* ContentView.swift in Sources */,
+				ADFBA2B424C21A5C002C8BC5 /* EditProfileVC.swift in Sources */,
+				AD6C449824C12ABC00371D48 /* SceneDelegate.swift in Sources */,
+				ADFBA2B224C20AB6002C8BC5 /* SidebarView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		AD6C44A324C12ADD00371D48 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AD6C44A424C12ADD00371D48 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		AD6C44A724C12ADD00371D48 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AD6C44A824C12ADD00371D48 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AD6C44AA24C12ADD00371D48 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EF737532B76ADAF50AEB5539 /* Pods-Onest Comunica.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Onest Comunica/Onest Comunica.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 9;
+				DEVELOPMENT_ASSET_PATHS = "\"Onest Comunica/Preview Content\"";
+				DEVELOPMENT_TEAM = 4NUR2UTMCG;
+				ENABLE_BITCODE = NO;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "Onest Comunica/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.onest.mobile.Onest-Comunica";
+				PRODUCT_NAME = "Onest Comunica";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AD6C44AB24C12ADD00371D48 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EC587686C8176CCAEA77F136 /* Pods-Onest Comunica.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Onest Comunica/Onest Comunica.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 9;
+				DEVELOPMENT_ASSET_PATHS = "\"Onest Comunica/Preview Content\"";
+				DEVELOPMENT_TEAM = 4NUR2UTMCG;
+				ENABLE_BITCODE = NO;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "Onest Comunica/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.onest.mobile.Onest-Comunica";
+				PRODUCT_NAME = "Onest Comunica";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AD6C448D24C12ABC00371D48 /* Build configuration list for PBXProject "Onest Comunica" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD6C44A724C12ADD00371D48 /* Debug */,
+				AD6C44A824C12ADD00371D48 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AD6C44A924C12ADD00371D48 /* Build configuration list for PBXNativeTarget "Onest Comunica" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD6C44AA24C12ADD00371D48 /* Debug */,
+				AD6C44AB24C12ADD00371D48 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		AD6C449924C12ABC00371D48 /* Onest_Comunica.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				AD6C449A24C12ABC00371D48 /* Onest_Comunica.xcdatamodel */,
+			);
+			currentVersion = AD6C449A24C12ABC00371D48 /* Onest_Comunica.xcdatamodel */;
+			path = Onest_Comunica.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = AD6C448A24C12ABC00371D48 /* Project object */;
+}

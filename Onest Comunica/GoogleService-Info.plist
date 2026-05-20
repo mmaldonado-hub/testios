@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>637956384762-so7t2boaltsavv90a951r2suk3pkkpqb.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.637956384762-so7t2boaltsavv90a951r2suk3pkkpqb</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>637956384762-3h5883819hg34h4kvuffrvnv20qtoufb.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBENCx5so4WxT6eO_-06r0sEC_03hSYCBQ</string>
+	<key>GCM_SENDER_ID</key>
+	<string>637956384762</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.onest.mobile.Onest-Comunica</string>
+	<key>PROJECT_ID</key>
+	<string>onest-social</string>
+	<key>STORAGE_BUCKET</key>
+	<string>onest-social.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:637956384762:ios:64b748be0c72c5bd3ae643</string>
+	<key>DATABASE_URL</key>
+	<string>https://onest-social.firebaseio.com</string>
+</dict>
+</plist>

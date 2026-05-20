@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="EHf-IW-A2E">
+            <objects>
+                <viewController id="01J-lp-oVM" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleAspectFit" id="Ze5-6b-2t3">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView opaque="NO" clipsSubviews="YES" clearsContextBeforeDrawing="NO" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="Image" highlightedImage="Image" highlighted="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Tmh-6f-nHd">
+                                <rect key="frame" x="10" y="48" width="414" height="209"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="Tmh-6f-nHd" secondAttribute="height" multiplier="414:209" id="5r6-lj-SSJ"/>
+                                    <constraint firstAttribute="width" constant="414" id="NWb-j7-fzp"/>
+                                    <constraint firstAttribute="width" secondItem="Tmh-6f-nHd" secondAttribute="height" multiplier="414:209" id="Y9H-Nt-r2e"/>
+                                    <constraint firstAttribute="height" constant="209" id="m57-D9-KYQ"/>
+                                </constraints>
+                                <preferredSymbolConfiguration key="preferredSymbolConfiguration" scale="large"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="Tmh-6f-nHd" firstAttribute="centerX" secondItem="Ze5-6b-2t3" secondAttribute="centerX" id="Iva-2O-Hyo"/>
+                            <constraint firstAttribute="trailing" secondItem="Tmh-6f-nHd" secondAttribute="trailing" constant="10" id="Vip-k1-pdh"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="Tmh-6f-nHd" secondAttribute="bottom" id="XPQ-2a-Chb"/>
+                            <constraint firstItem="Tmh-6f-nHd" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="gy7-9p-O8Y"/>
+                            <constraint firstItem="Tmh-6f-nHd" firstAttribute="centerY" secondItem="Ze5-6b-2t3" secondAttribute="centerY" id="n5a-1r-qF2"/>
+                            <constraint firstItem="Tmh-6f-nHd" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" constant="10" id="pYX-E6-tsR"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-346.37681159420293" y="377.67857142857139"/>
+        </scene>
+    </scenes>
+    <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+    <resources>
+        <image name="Image" width="150" height="47"/>
+    </resources>
+</document>
